@@ -1,0 +1,239 @@
+*{
+    padding: 0;
+    box-sizing: border-box;
+    margin: 0;
+}
+
+.light{
+    background-color: #f5efe6;
+    transition: 0.5s;
+}
+
+.dark{
+    background-color: rgb(42, 42, 42);
+    color: white;
+    transition: 0.5s;
+}
+
+.nav-bar{
+    height: 60px;
+    background-color: bisque;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    overflow: hidden;
+    box-shadow:  0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+
+
+.mode-button,.Fav{
+    border-style:none ;
+    border-radius: 10%;
+    box-shadow:  0 4px 10px rgba(0, 0, 0, 0.2);
+    padding: 2px 10px;
+}
+
+.mode-button{
+    margin-left: 30px;
+}
+
+.Fav{
+    margin-right: 30px;
+}
+
+.D1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 1rem;
+    overflow: hidden;
+}
+
+.display{
+    height: 300px;
+    width: 500px;
+    background-color: bisque;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5%;
+    box-shadow:  0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+
+.screen1{
+    display: none;
+}
+.screen2{
+    display: none;
+    margin: 60px;
+    
+}
+.active{
+    display: flex;
+    gap: 5px;
+    transition: 1s;
+}
+
+.city-name{
+    box-shadow:  0 4px 10px rgba(0, 0, 0, 0.2);
+    border-radius: 5%;
+    border-style: none;
+}
+
+.search-btn{
+    background-color: rgb(255, 149, 0);
+    color: white;
+    border-radius: 5%;
+    border-style: none;
+    box-shadow:  0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.city-name, .search-btn{
+    height: 30px;
+    padding: 5px;
+}
+
+
+.D2{
+    display: block;
+    align-items: center;
+    min-height: 100vh;
+    padding: 1rem;
+    overflow: hidden;
+}
+
+.D2-H1{
+    margin-top: 10px;
+    text-align: center;
+}
+.D2-1{
+    margin-top: 60px;
+    display: flex;
+    justify-content: space-evenly;
+    align-content: center;
+
+}
+
+.forcast{
+    background-color: #58525299;
+    height: 200px;
+    width: 150px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 5%;
+    border-style: none;
+    box-shadow:  0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.fav-list {
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    display: none;
+    flex-direction: column;
+    min-width: 150px;
+    z-index: 100;
+}
+
+.fav-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px;
+    cursor: pointer;
+    border-bottom: 1px solid #ddd;
+}
+
+.fav-item:hover {
+    background-color: #f2f2f2;
+}
+
+.remove-btn {
+    color: red;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+@media (max-width: 768px) {
+
+    .display {
+        width: 90%;
+        height: auto;
+        padding: 20px;
+    }
+
+    .D2-1 {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .forcast {
+        width: 45%;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .nav-bar {
+        height: auto;
+        padding: 10px;
+    }
+
+    .mode-button,
+    .Fav {
+        font-size: 14px;
+        padding: 5px 10px;
+    }
+
+    .display {
+        width: 95%;
+    }
+
+    .active {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .city-name,
+    .search-btn {
+        width: 100%;
+    }
+
+    .D2-1 {
+        gap: 10px;
+    }
+
+    .fav-list {
+        width: 80%;
+        right: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .forcast {
+        width: 90%;
+    }
+
+    .D2-H1 {
+        font-size: 20px;
+    }
+
+    .forcast h3 {
+        font-size: 14px;
+    }
+
+    .forcast span {
+        font-size: 13px;
+    }
+}
